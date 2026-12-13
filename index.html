@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>עובדתי · כל הקישורים</title>
+<meta name="description" content="עובדות מטורפות, בדוקות במקורות, בפחות מדקה. סרטון חדש בכל שני, חמישי ושבת.">
+<meta property="og:title" content="עובדתי 🤯">
+<meta property="og:description" content="עובדות מטורפות, בדוקות במקורות, בפחות מדקה.">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F1B2D;--navy2:#17263d;--yellow:#FFC83D;--grey:#8A97AB}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 50% -10%,#203556 0%,var(--navy) 55%);color:#fff;font-family:Rubik,system-ui,sans-serif;display:flex;justify-content:center}
+.wrap{width:100%;max-width:460px;padding:48px 20px 40px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.logo{width:96px;height:96px;background:var(--yellow);border-radius:28px 28px 28px 8px;display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:46px;box-shadow:0 10px 30px rgba(255,200,61,.25);animation:pop .6s cubic-bezier(.2,1.4,.4,1) both}
+h1{margin:10px 0 0;font-size:34px;font-weight:900}
+.tag{margin:0;color:#d5dbe5;text-align:center;line-height:1.5;font-weight:500}
+.when{background:rgba(255,200,61,.12);color:var(--yellow);border:1px solid rgba(255,200,61,.35);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700}
+.links{width:100%;display:grid;gap:12px;margin-top:10px}
+a.btn{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;background:var(--navy2);border:1px solid #2a3b57;border-radius:18px;padding:16px 18px;font-weight:700;font-size:17px;transition:transform .15s,background .15s;animation:up .5s cubic-bezier(.2,.8,.2,1) both}
+a.btn:hover,a.btn:active{transform:translateY(-2px);background:#1d3050}
+a.btn .i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex-shrink:0}
+a.btn small{display:block;color:var(--grey);font-size:13px;font-weight:500;margin-top:2px}
+a.btn.main{background:var(--yellow);color:var(--navy);border-color:var(--yellow)}
+a.btn.main small{color:#5b4a14}
+a.btn:nth-child(2){animation-delay:.07s}a.btn:nth-child(3){animation-delay:.14s}
+.foot{color:var(--grey);font-size:12.5px;margin-top:18px;text-align:center}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes up{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="logo" aria-hidden="true">ע!</div>
+  <h1>עובדתי</h1>
+  <p class="tag">עובדות מטורפות, בדוקות במקורות,<br>בפחות מדקה 🤯</p>
+  <span class="when">סרטון חדש בכל שני, חמישי ושבת · 19:30</span>
+  <nav class="links">
+    <a class="btn main" href="https://www.youtube.com/@ovdati_il" target="_blank" rel="noopener">
+      <span class="i" style="background:#0F1B2D"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFC83D" d="M9 7.5v9l7.5-4.5z"/></svg></span>
+      <span>יוטיוב<small>הסיפורים המלאים בסרטונים ארוכים</small></span>
+    </a>
+    <a class="btn" href="https://www.tiktok.com/@ovdati_il" target="_blank" rel="noopener">
+      <span class="i" style="background:#000"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M15.5 3c.3 2.3 1.8 3.8 4 4v3c-1.5 0-2.8-.4-4-1.2V15a6 6 0 1 1-6-6v3.1A3 3 0 1 0 12.5 15V3z"/></svg></span>
+      <span>טיקטוק<small>עובדה חדשה בפחות מדקה</small></span>
+    </a>
+    <a class="btn" href="https://www.instagram.com/ovdati_il" target="_blank" rel="noopener">
+      <span class="i" style="background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4)"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17" cy="7" r="1.2" fill="#fff"/></svg></span>
+      <span>אינסטגרם<small>Reels של עובדתי</small></span>
+    </a>
+  </nav>
+  <p class="foot">@ovdati_il · עובדתי</p>
+</main>
+</body>
+</html>
